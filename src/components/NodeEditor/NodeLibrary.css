@@ -1,0 +1,118 @@
+.node-library {
+    width: 260px;
+    height: 100%;
+    background: var(--color-bg-secondary);
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.library-header {
+    padding: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.library-header h3 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 4px;
+}
+
+.library-hint {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+}
+
+.library-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--space-sm);
+}
+
+.node-category {
+    margin-bottom: var(--space-md);
+}
+
+.node-category:last-child {
+    margin-bottom: 0;
+}
+
+.category-title {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-xs);
+    padding-left: 4px;
+}
+
+.category-nodes {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.library-node {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: grab;
+    transition: all 0.2s;
+}
+
+.library-node:hover {
+    background: var(--color-bg-hover);
+    border-color: var(--node-color);
+    box-shadow: 0 0 0 1px var(--node-color);
+    transform: translateX(2px);
+}
+
+.library-node:active {
+    cursor: grabbing;
+    transform: scale(0.98);
+}
+
+.library-node-icon {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--node-color);
+    border-radius: var(--radius-sm);
+    color: white;
+    flex-shrink: 0;
+    opacity: 0.9;
+}
+
+.library-node-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    flex: 1;
+}
+
+.library-node-label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.library-node-desc {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
