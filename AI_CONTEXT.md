@@ -428,6 +428,21 @@ VITE_OPENAI_API_KEY=optional
 
 ## 📜 Change Log
 
+### 2026-01-08 - System Evaluation & Improvement Plan
+**Created by**: AI Assistant (Kiro)
+
+#### Đánh giá hệ thống: 7.5/10 (Solid MVP)
+- **Điểm mạnh**: Kiến trúc tốt, Tech stack hiện đại, Features đầy đủ
+- **Cần cải thiện**: Security (API key), Persistence, Error handling, Testing
+
+#### Kế hoạch cải thiện (4 Phases)
+- **Phase 1**: Critical Fixes - Backend proxy, LocalStorage, Toast notifications
+- **Phase 2**: Performance - Code splitting, Lazy loading
+- **Phase 3**: UX - Undo/Redo, Keyboard shortcuts, UI polish
+- **Phase 4**: Testing - Unit tests, E2E tests, Documentation
+
+- **Files created**: `IMPROVEMENT_PLAN.md` - Kế hoạch chi tiết với timeline 2-3 tuần
+
 ### 2026-01-08 - UI Bug Fixes
 **Fixed by**: AI Assistant (Kiro)
 
